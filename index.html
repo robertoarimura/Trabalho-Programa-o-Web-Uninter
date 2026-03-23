@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Roberto Arimura</title>
+    <!-- Importando o CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <div class="logo">Roberto Arimura</div>
+            
+            <!-- Links de navegação do site -->
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            
+            <!-- Botão para mudar o tema (claro/escuro) -->
+            <div class="dark-mode">
+                <button id="theme-toggle">🌙 Mudar Tema</button>
+            </div>
+
+            <!-- Ícone do menu mobile -->
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Banner principal -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1>Bem-vindo ao meu site!</h1>
+                <p>Estudante de ADS apaixonado por tecnologia e inovação.</p>
+                <a href="#sobre" class="cta-button">Conheça mais</a>
+            </div>
+        </section>
+
+        <!-- Seção sobre mim -->
+        <section id="sobre" class="section">
+            <h1>Sobre Mim</h1>
+            <div class="content-box">
+                <p>
+                    Olá! Meu nome é Roberto Arimura, sou estudante de Análise e Desenvolvimento de Sistemas. 
+                    Sempre gostei de tecnologia, mas meu interesse real começou na ETEC de Peruíbe, onde fiz o curso técnico de ADS junto com o ensino médio.
+                </p>
+                <p>
+                    Lá eu aprendi o básico de programação, banco de dados e design. Meu TCC foi um projeto bem legal de transcrição de Libras para texto, o que me abriu os olhos para como a tecnologia pode ajudar as pessoas.
+                </p>
+                <p>
+                    Quando não estou estudando, gosto bastante de jogar videogame e também me aventuro na produção musical.
+                </p>
+                
+                <h3>O que eu gosto de fazer:</h3>
+                <ul>
+                    <li>Programar e criar sites</li>
+                    <li>Jogar diversos games</li>
+                    <li>Produzir música</li>
+                    <li>Estudar coisas novas de tecnologia</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Seção de formação acadêmica -->
+        <section id="formacao" class="section">
+            <h1>Minha Formação</h1>
+            <div class="content-box">
+                <h3>Educação</h3>
+                <ul>
+                    <li><strong>Faculdade de ADS</strong> - UNINTER (2025 - cursando)</li>
+                    <li><strong>Ensino Médio Técnico</strong> - ETEC de Peruíbe (Concluído em 2024)</li>
+                </ul>
+                <h3>Idiomas</h3>
+                <ul>
+                    <li>Português (Nativo)</li>
+                    <li>Inglês (Intermediário)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Meus projetos -->
+        <section id="portfolio" class="section">
+            <h1>Portfólio</h1>
+            <div class="portfolio-grid">
+                <div class="project-card">
+                    <h3>Meu Primeiro Site</h3>
+                    <p>Um dos meus primeiros projetos feitos totalmente do zero, usando o que eu sabia na época.</p>
+                    <a href="https://robertoarimura.github.io/Card/" target="_blank">Link do Projeto</a>
+                </div>
+                <div class="project-card">
+                    <h3>R-P Movies</h3>
+                    <p>Um clone da Netflix que fiz na ETEC para treinar HTML, CSS e JS.</p>
+                    <a href="https://r-p-movies.vercel.app/" target="_blank">Link do Projeto</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulário de contato -->
+        <section id="contato" class="section">
+            <h1>Contato</h1>
+            <div class="content-box">
+                <p>Se quiser falar comigo, é só preencher o formulário abaixo:</p>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label>Nome:</label>
+                        <input type="text" id="nome" placeholder="Digite seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label>E-mail:</label>
+                        <input type="email" id="email" placeholder="seuemail@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Mensagem:</label>
+                        <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                    </div>
+                    <button type="submit" id="btn-enviar">Enviar</button>
+                </form>
+                
+                <!-- Feedback do envio -->
+                <div id="msg-feedback" class="hidden"></div>
+                
+                <div class="social-links">
+                    <h3>Redes Sociais:</h3>
+                    <a href="https://github.com/robertoarimura" target="_blank">GitHub</a> |
+                    <a href="https://www.linkedin.com/in/robertoarimura/" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Roberto Arimura - Trabalho de Programação Web</p>
+    </footer>
+
+    <!-- Importando o JavaScript no final da página -->
+    <script src="script.js"></script>
+</body>
+</html>
